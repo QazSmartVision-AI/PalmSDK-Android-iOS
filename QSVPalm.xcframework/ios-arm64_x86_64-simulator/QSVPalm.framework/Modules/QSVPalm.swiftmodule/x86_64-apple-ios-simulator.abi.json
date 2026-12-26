@@ -1,0 +1,1858 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "QSVPalm",
+    "printedName": "QSVPalm",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CQSVPalm",
+        "printedName": "CQSVPalm",
+        "declKind": "Import",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PalmError",
+        "printedName": "PalmError",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "Code",
+            "printedName": "Code",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "licenseInvalid",
+                "printedName": "licenseInvalid",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO14licenseInvalidyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO14licenseInvalidyA2EmF",
+                "moduleName": "QSVPalm",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "licenseAppMismatch",
+                "printedName": "licenseAppMismatch",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO18licenseAppMismatchyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO18licenseAppMismatchyA2EmF",
+                "moduleName": "QSVPalm",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "licenseExpired",
+                "printedName": "licenseExpired",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO14licenseExpiredyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO14licenseExpiredyA2EmF",
+                "moduleName": "QSVPalm",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "invalidArgument",
+                "printedName": "invalidArgument",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO15invalidArgumentyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO15invalidArgumentyA2EmF",
+                "moduleName": "QSVPalm"
+              },
+              {
+                "kind": "Var",
+                "name": "failed",
+                "printedName": "failed",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO6failedyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO6failedyA2EmF",
+                "moduleName": "QSVPalm"
+              },
+              {
+                "kind": "Var",
+                "name": "closed",
+                "printedName": "closed",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(QSVPalm.PalmError.Code.Type) -> QSVPalm.PalmError.Code",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Code",
+                        "printedName": "QSVPalm.PalmError.Code",
+                        "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "QSVPalm.PalmError.Code.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Code",
+                            "printedName": "QSVPalm.PalmError.Code",
+                            "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO6closedyA2EmF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO6closedyA2EmF",
+                "moduleName": "QSVPalm",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "QSVPalm.PalmError.Code",
+                    "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "QSVPalm.PalmError.Code",
+                    "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO2eeoiySbAE_AEtFZ",
+                "moduleName": "QSVPalm",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO9hashValueSivp",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO9hashValueSivp",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:7QSVPalm9PalmErrorV4CodeO9hashValueSivg",
+                    "mangledName": "$s7QSVPalm9PalmErrorV4CodeO9hashValueSivg",
+                    "moduleName": "QSVPalm",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s7QSVPalm9PalmErrorV4CodeO4hash4intoys6HasherVz_tF",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:7QSVPalm9PalmErrorV4CodeO",
+            "mangledName": "$s7QSVPalm9PalmErrorV4CodeO",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Code",
+                "printedName": "QSVPalm.PalmError.Code",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmErrorV4codeAC4CodeOvp",
+            "mangledName": "$s7QSVPalm9PalmErrorV4codeAC4CodeOvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Code",
+                    "printedName": "QSVPalm.PalmError.Code",
+                    "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmErrorV4codeAC4CodeOvg",
+                "mangledName": "$s7QSVPalm9PalmErrorV4codeAC4CodeOvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmErrorV7messageSSvp",
+            "mangledName": "$s7QSVPalm9PalmErrorV7messageSSvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmErrorV7messageSSvg",
+                "mangledName": "$s7QSVPalm9PalmErrorV7messageSSvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorDescription",
+            "printedName": "errorDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmErrorV16errorDescriptionSSSgvp",
+            "mangledName": "$s7QSVPalm9PalmErrorV16errorDescriptionSSSgvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmErrorV16errorDescriptionSSSgvg",
+                "mangledName": "$s7QSVPalm9PalmErrorV16errorDescriptionSSSgvg",
+                "moduleName": "QSVPalm",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmError",
+                "printedName": "QSVPalm.PalmError",
+                "usr": "s:7QSVPalm9PalmErrorV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Code",
+                "printedName": "QSVPalm.PalmError.Code",
+                "usr": "s:7QSVPalm9PalmErrorV4CodeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm9PalmErrorVyA2C4CodeO_SStcfc",
+            "mangledName": "$s7QSVPalm9PalmErrorVyA2C4CodeO_SStcfc",
+            "moduleName": "QSVPalm",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "check",
+            "printedName": "check(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "QSVPalmStatus",
+                "printedName": "CQSVPalm.QSVPalmStatus",
+                "usr": "c:@EA@QSVPalmStatus"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm9PalmErrorV5checkyySo0A6StatusaKFZ",
+            "mangledName": "$s7QSVPalm9PalmErrorV5checkyySo0A6StatusaKFZ",
+            "moduleName": "QSVPalm",
+            "static": true,
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7QSVPalm9PalmErrorV",
+        "mangledName": "$s7QSVPalm9PalmErrorV",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CQSVPalm",
+        "printedName": "CQSVPalm",
+        "declKind": "Import",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PalmImage",
+        "printedName": "PalmImage",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "maxDimension",
+            "printedName": "maxDimension",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmImageV12maxDimensionSivpZ",
+            "mangledName": "$s7QSVPalm9PalmImageV12maxDimensionSivpZ",
+            "moduleName": "QSVPalm",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmImageV12maxDimensionSivgZ",
+                "mangledName": "$s7QSVPalm9PalmImageV12maxDimensionSivgZ",
+                "moduleName": "QSVPalm",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "width",
+            "printedName": "width",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmImageV5widthSivp",
+            "mangledName": "$s7QSVPalm9PalmImageV5widthSivp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmImageV5widthSivg",
+                "mangledName": "$s7QSVPalm9PalmImageV5widthSivg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "height",
+            "printedName": "height",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmImageV6heightSivp",
+            "mangledName": "$s7QSVPalm9PalmImageV6heightSivp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmImageV6heightSivg",
+                "mangledName": "$s7QSVPalm9PalmImageV6heightSivg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "id",
+            "printedName": "id",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm9PalmImageV2id10Foundation4UUIDVvp",
+            "mangledName": "$s7QSVPalm9PalmImageV2id10Foundation4UUIDVvp",
+            "moduleName": "QSVPalm",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm9PalmImageV2id10Foundation4UUIDVvg",
+                "mangledName": "$s7QSVPalm9PalmImageV2id10Foundation4UUIDVvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "isInternal": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rgb:width:height:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.UInt8]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt8",
+                    "printedName": "Swift.UInt8",
+                    "usr": "s:s5UInt8V"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm9PalmImageV3rgb5width6heightACSays5UInt8VG_S2itKcfc",
+            "mangledName": "$s7QSVPalm9PalmImageV3rgb5width6heightACSays5UInt8VG_S2itKcfc",
+            "moduleName": "QSVPalm",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm9PalmImageVyACSo10CGImageRefaKcfc",
+            "mangledName": "$s7QSVPalm9PalmImageVyACSo10CGImageRefaKcfc",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm9PalmImageVyACSo7UIImageCKcfc",
+            "mangledName": "$s7QSVPalm9PalmImageVyACSo7UIImageCKcfc",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "withNative",
+            "printedName": "withNative(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(CQSVPalm.QSVPalmImage) throws -> τ_0_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "QSVPalmImage",
+                    "printedName": "CQSVPalm.QSVPalmImage",
+                    "usr": "c:@SA@QSVPalmImage"
+                  }
+                ],
+                "typeAttributes": [
+                  "noescape"
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm9PalmImageV10withNativeyxxSo0aC0aKXEKlF",
+            "mangledName": "$s7QSVPalm9PalmImageV10withNativeyxxSo0aC0aKXEKlF",
+            "moduleName": "QSVPalm",
+            "genericSig": "<τ_0_0>",
+            "sugared_genericSig": "<T>",
+            "isInternal": true,
+            "declAttributes": [
+              "Rethrows",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7QSVPalm9PalmImageV",
+        "mangledName": "$s7QSVPalm9PalmImageV",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CQSVPalm",
+        "printedName": "CQSVPalm",
+        "declKind": "Import",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QSVPalm"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Palm",
+        "printedName": "Palm",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "confidence",
+            "printedName": "confidence",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm4PalmV10confidenceSfvp",
+            "mangledName": "$s7QSVPalm4PalmV10confidenceSfvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Float",
+                    "printedName": "Swift.Float",
+                    "usr": "s:Sf"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm4PalmV10confidenceSfvg",
+                "mangledName": "$s7QSVPalm4PalmV10confidenceSfvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "landmarks",
+            "printedName": "landmarks",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CoreFoundation.CGPoint]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm4PalmV9landmarksSaySo7CGPointVGvp",
+            "mangledName": "$s7QSVPalm4PalmV9landmarksSaySo7CGPointVGvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CoreFoundation.CGPoint]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm4PalmV9landmarksSaySo7CGPointVGvg",
+                "mangledName": "$s7QSVPalm4PalmV9landmarksSaySo7CGPointVGvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isUsable",
+            "printedName": "isUsable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm4PalmV8isUsableSbvp",
+            "mangledName": "$s7QSVPalm4PalmV8isUsableSbvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm4PalmV8isUsableSbvg",
+                "mangledName": "$s7QSVPalm4PalmV8isUsableSbvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "bounds",
+            "printedName": "bounds",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm4PalmV6boundsSo6CGRectVvp",
+            "mangledName": "$s7QSVPalm4PalmV6boundsSo6CGRectVvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGRect",
+                    "printedName": "CoreFoundation.CGRect",
+                    "usr": "c:@S@CGRect"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm4PalmV6boundsSo6CGRectVvg",
+                "mangledName": "$s7QSVPalm4PalmV6boundsSo6CGRectVvg",
+                "moduleName": "QSVPalm",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7QSVPalm4PalmV",
+        "mangledName": "$s7QSVPalm4PalmV",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PalmTemplate",
+        "printedName": "PalmTemplate",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "size",
+            "printedName": "size",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm12PalmTemplateV4sizeSivpZ",
+            "mangledName": "$s7QSVPalm12PalmTemplateV4sizeSivpZ",
+            "moduleName": "QSVPalm",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm12PalmTemplateV4sizeSivgZ",
+                "mangledName": "$s7QSVPalm12PalmTemplateV4sizeSivgZ",
+                "moduleName": "QSVPalm",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "data",
+            "printedName": "data",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7QSVPalm12PalmTemplateV4data10Foundation4DataVvp",
+            "mangledName": "$s7QSVPalm12PalmTemplateV4data10Foundation4DataVvp",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7QSVPalm12PalmTemplateV4data10Foundation4DataVvg",
+                "mangledName": "$s7QSVPalm12PalmTemplateV4data10Foundation4DataVvg",
+                "moduleName": "QSVPalm",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmTemplate",
+                "printedName": "QSVPalm.PalmTemplate",
+                "usr": "s:7QSVPalm12PalmTemplateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm12PalmTemplateV4dataAC10Foundation4DataV_tKcfc",
+            "mangledName": "$s7QSVPalm12PalmTemplateV4dataAC10Foundation4DataV_tKcfc",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "verify",
+            "printedName": "verify(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmTemplate",
+                "printedName": "QSVPalm.PalmTemplate",
+                "usr": "s:7QSVPalm12PalmTemplateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmTemplate",
+                "printedName": "QSVPalm.PalmTemplate",
+                "usr": "s:7QSVPalm12PalmTemplateV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm12PalmTemplateV6verifyySfAC_ACtFZ",
+            "mangledName": "$s7QSVPalm12PalmTemplateV6verifyySfAC_ACtFZ",
+            "moduleName": "QSVPalm",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7QSVPalm12PalmTemplateV",
+        "mangledName": "$s7QSVPalm12PalmTemplateV",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "QsvPalm",
+        "printedName": "QsvPalm",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(license:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "QsvPalm",
+                "printedName": "QSVPalm.QsvPalm",
+                "usr": "s:7QSVPalm7QsvPalmC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm7QsvPalmC7licenseACSS_tKcfc",
+            "mangledName": "$s7QSVPalm7QsvPalmC7licenseACSS_tKcfc",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Convenience",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(license:bundleIdentifier:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "QsvPalm",
+                "printedName": "QSVPalm.QsvPalm",
+                "usr": "s:7QSVPalm7QsvPalmC"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7QSVPalm7QsvPalmC7license16bundleIdentifierACSS_SSSgtKcfc",
+            "mangledName": "$s7QSVPalm7QsvPalmC7license16bundleIdentifierACSS_SSSgtKcfc",
+            "moduleName": "QSVPalm",
+            "isInternal": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "close",
+            "printedName": "close()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm7QsvPalmC5closeyyF",
+            "mangledName": "$s7QSVPalm7QsvPalmC5closeyyF",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "detect",
+            "printedName": "detect(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QSVPalm.Palm?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Palm",
+                    "printedName": "QSVPalm.Palm",
+                    "usr": "s:7QSVPalm4PalmV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm7QsvPalmC6detectyAA0C0VSgAA0C5ImageVKF",
+            "mangledName": "$s7QSVPalm7QsvPalmC6detectyAA0C0VSgAA0C5ImageVKF",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "extractTemplate",
+            "printedName": "extractTemplate(_:palm:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PalmTemplate",
+                "printedName": "QSVPalm.PalmTemplate",
+                "usr": "s:7QSVPalm12PalmTemplateV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Palm",
+                "printedName": "QSVPalm.Palm",
+                "usr": "s:7QSVPalm4PalmV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm7QsvPalmC15extractTemplate_4palmAA0cE0VAA0C5ImageV_AA0C0VtKF",
+            "mangledName": "$s7QSVPalm7QsvPalmC15extractTemplate_4palmAA0cE0VAA0C5ImageV_AA0C0VtKF",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "alignedCrop",
+            "printedName": "alignedCrop(_:palm:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGImage",
+                "printedName": "CoreGraphics.CGImage",
+                "usr": "c:@T@CGImageRef"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Palm",
+                "printedName": "QSVPalm.Palm",
+                "usr": "s:7QSVPalm4PalmV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm7QsvPalmC11alignedCrop_4palmSo10CGImageRefaAA0C5ImageV_AA0C0VtKF",
+            "mangledName": "$s7QSVPalm7QsvPalmC11alignedCrop_4palmSo10CGImageRefaAA0C5ImageV_AA0C0VtKF",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sharpness",
+            "printedName": "sharpness(_:palm:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Float",
+                "printedName": "Swift.Float",
+                "usr": "s:Sf"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PalmImage",
+                "printedName": "QSVPalm.PalmImage",
+                "usr": "s:7QSVPalm9PalmImageV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Palm",
+                "printedName": "QSVPalm.Palm",
+                "usr": "s:7QSVPalm4PalmV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7QSVPalm7QsvPalmC9sharpness_4palmSfAA0C5ImageV_AA0C0VtKF",
+            "mangledName": "$s7QSVPalm7QsvPalmC9sharpness_4palmSfAA0C5ImageV_AA0C0VtKF",
+            "moduleName": "QSVPalm",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:7QSVPalm7QsvPalmC",
+        "mangledName": "$s7QSVPalm7QsvPalmC",
+        "moduleName": "QSVPalm",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/tom\/Documents\/QSV\/palm\/PalmSDK-iOS\/Sources\/QSVPalmCore\/PalmImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 515,
+      "length": 4,
+      "value": "4096"
+    },
+    {
+      "filePath": "\/Users\/tom\/Documents\/QSV\/palm\/PalmSDK-iOS\/Sources\/QSVPalmCore\/PalmImage.swift",
+      "kind": "StringLiteral",
+      "offset": 557,
+      "length": 51,
+      "value": "\"The image must be 1 to 4096 pixels wide and high.\""
+    }
+  ]
+}

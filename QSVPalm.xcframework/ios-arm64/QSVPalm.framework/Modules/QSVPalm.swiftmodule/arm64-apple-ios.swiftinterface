@@ -1,0 +1,63 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name QSVPalm -package-name QazSmartVisionPalmSDK
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import CoreGraphics
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public struct PalmError : Foundation::LocalizedError, Swift::Sendable {
+  public enum Code : Swift::Sendable {
+    case licenseInvalid
+    case licenseAppMismatch
+    case licenseExpired
+    case invalidArgument
+    case failed
+    case closed
+    public static func == (a: QSVPalm::PalmError.QSVPalm::Code, b: QSVPalm::PalmError.QSVPalm::Code) -> Swift::Bool
+    public func hash(into hasher: inout Swift::Hasher)
+    public var hashValue: Swift::Int {
+      get
+    }
+  }
+  public let code: QSVPalm::PalmError.QSVPalm::Code
+  public let message: Swift::String
+  public var errorDescription: Swift::String? {
+    get
+  }
+}
+public struct PalmImage : @unchecked Swift::Sendable {
+  public static let maxDimension: Swift::Int
+  public let width: Swift::Int
+  public let height: Swift::Int
+  public init(_ image: CoreGraphics::CGImage) throws
+  public init(_ image: UIKit::UIImage) throws
+}
+public struct Palm : Swift::Sendable {
+  public let confidence: Swift::Float
+  public let landmarks: [CoreFoundation::CGPoint]
+  public let isUsable: Swift::Bool
+  public var bounds: CoreFoundation::CGRect {
+    get
+  }
+}
+public struct PalmTemplate : Swift::Sendable {
+  public static let size: Swift::Int
+  public let data: Foundation::Data
+  public init(data: Foundation::Data) throws
+  public static func verify(_ a: QSVPalm::PalmTemplate, _ b: QSVPalm::PalmTemplate) -> Swift::Float
+}
+@_hasMissingDesignatedInitializers final public class QsvPalm : @unchecked Swift::Sendable {
+  convenience public init(license: Swift::String) throws
+  @objc deinit
+  final public func close()
+  final public func detect(_ image: QSVPalm::PalmImage) throws -> QSVPalm::Palm?
+  final public func extractTemplate(_ image: QSVPalm::PalmImage, palm: QSVPalm::Palm) throws -> QSVPalm::PalmTemplate
+  final public func alignedCrop(_ image: QSVPalm::PalmImage, palm: QSVPalm::Palm) throws -> CoreGraphics::CGImage
+  final public func sharpness(_ image: QSVPalm::PalmImage, palm: QSVPalm::Palm) throws -> Swift::Float
+}
+extension QSVPalm::PalmError.QSVPalm::Code : Swift::Equatable {}
+extension QSVPalm::PalmError.QSVPalm::Code : Swift::Hashable {}
