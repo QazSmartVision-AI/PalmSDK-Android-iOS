@@ -98,7 +98,7 @@ above 0.71. Left and right hands are different palms.
    }
    ```
 
-The [Android sample README](PalmDemo-Android/README.md) covers building the sample, storing
+The [Android sample README](https://github.com/QazSmartVision-AI/PalmDemo-Android#readme) covers building the sample, storing
 templates and the license errors.
 
 ## Get started on iOS
@@ -122,7 +122,7 @@ templates and the license errors.
    sdk.close()
    ```
 
-The [iOS sample README](PalmDemo-iOS/README.md) covers building the sample, Swift Package Manager,
+The [iOS sample README](https://github.com/QazSmartVision-AI/PalmDemo-iOS#readme) covers building the sample, Swift Package Manager,
 storing templates and the license errors.
 
 ## Licenses
