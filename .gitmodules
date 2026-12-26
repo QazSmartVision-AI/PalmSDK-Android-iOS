@@ -1,0 +1,6 @@
+[submodule "PalmDemo-Android"]
+	path = PalmDemo-Android
+	url = https://github.com/QazSmartVision-AI/PalmDemo-Android.git
+[submodule "PalmDemo-iOS"]
+	path = PalmDemo-iOS
+	url = https://github.com/QazSmartVision-AI/PalmDemo-iOS.git
