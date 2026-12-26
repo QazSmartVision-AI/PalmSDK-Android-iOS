@@ -22,8 +22,8 @@ Everything runs on the device, with no network connection.
 | --- | --- |
 | `qsvpalm-release.aar` | Palm SDK for Android: native libraries and models |
 | `QSVPalm.xcframework` | Palm SDK for iOS: device (arm64) and simulator (arm64 and x86_64) slices, and the models |
-| [`PalmDemo-Android`](PalmDemo-Android) | Android sample app (Kotlin) |
-| [`PalmDemo-iOS`](PalmDemo-iOS) | iOS sample app (SwiftUI) |
+| [`PalmDemo-Android`](https://github.com/QazSmartVision-AI/PalmDemo-Android) | Android sample app (Kotlin) |
+| [`PalmDemo-iOS`](https://github.com/QazSmartVision-AI/PalmDemo-iOS) | iOS sample app (SwiftUI) |
 
 Each sample enrolls palms from the photo library or the live camera, identifies from a photo or the
 live camera, lists enrolled palms and includes a Quickstart screen.
