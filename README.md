@@ -12,23 +12,18 @@ Everything runs on the device, with no network connection.
 ![ABI](https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a%20%7C%20x86%20%7C%20x86__64-blue)
 ![On-device](https://img.shields.io/badge/runs-100%25%20on--device-success)
 
-[Screenshots and video](#sample-app-screenshots-and-video) · [What's here](#whats-here) · [API](#api) · [Requirements](#requirements) · [Android](#get-started-on-android) · [iOS](#get-started-on-ios) · [Licenses](#licenses) · [Support](#support)
+[Screenshots](#sample-app-screenshots) · [What's here](#whats-here) · [API](#api) · [Requirements](#requirements) · [Android](#get-started-on-android) · [iOS](#get-started-on-ios) · [Licenses](#licenses) · [Support](#support)
 
 </div>
 
-## Sample app screenshots and video
-
-<p align="center">
-  <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/palm-sdk/phone-demo.mp4"><img src="https://github.com/user-attachments/assets/fe3457bd-76e6-4989-a06f-10ed3e4cf421" width="280" alt="Palm Demo enrolling a palm and identifying it with the live camera"></a><br>
-  <em>Recorded on an iPhone with the iOS sample app. <a href="https://pub-61ba5c5d7d794c4bbe52260a9e3aec89.r2.dev/palm-sdk/phone-demo.mp4">Watch the full video</a>.</em>
-</p>
+## Sample app screenshots
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/79f4c765-9e09-49e2-beef-a8818319edcb" width="24%" alt="Palm Demo home screen with enroll, identify, enrolled palms and Quickstart options">
   <img src="https://github.com/user-attachments/assets/74a17a93-7dfc-4c7c-bde0-12e4554f7174" width="24%" alt="Enrolling a palm from the live camera, with the palm outlined in the frame">
   <img src="https://github.com/user-attachments/assets/37bf2b6a-9cd1-47a5-9a75-0536285664dc" width="24%" alt="Live camera identifying an enrolled palm with a match score of 0.86">
   <img src="https://github.com/user-attachments/assets/7c96e9cc-be2a-4f9b-b5bc-7a8fc932465b" width="24%" alt="Photo identified as an enrolled person with a match score of 0.92"><br>
-  <em>Home, live enrollment, live identification, and identification from a photo.</em>
+  <em>Home, live enrollment, live identification, and identification from a photo. Captured on an iPhone with the iOS sample app.</em>
 </p>
 
 ## What's here
