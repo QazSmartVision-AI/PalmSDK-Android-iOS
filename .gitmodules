@@ -4,3 +4,15 @@
 [submodule "PalmDemo-iOS"]
 	path = PalmDemo-iOS
 	url = https://github.com/QazSmartVision-AI/PalmDemo-iOS.git
+[submodule "PalmDemo-Flutter"]
+	path = PalmDemo-Flutter
+	url = https://github.com/QazSmartVision-AI/PalmDemo-Flutter.git
+[submodule "PalmDemo-React-Native"]
+	path = PalmDemo-React-Native
+	url = https://github.com/QazSmartVision-AI/PalmDemo-React-Native.git
+[submodule "PalmDemo-Ionic-Cordova"]
+	path = PalmDemo-Ionic-Cordova
+	url = https://github.com/QazSmartVision-AI/PalmDemo-Ionic-Cordova.git
+[submodule "PalmDemo-MAUI"]
+	path = PalmDemo-MAUI
+	url = https://github.com/QazSmartVision-AI/PalmDemo-MAUI.git

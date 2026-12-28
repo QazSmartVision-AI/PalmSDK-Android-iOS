@@ -24,6 +24,10 @@ Everything runs on the device, with no network connection.
 | `QSVPalm.xcframework` | Palm SDK for iOS: device (arm64) and simulator (arm64 and x86_64) slices, and the models |
 | [`PalmDemo-Android`](https://github.com/QazSmartVision-AI/PalmDemo-Android) | Android sample app (Kotlin) |
 | [`PalmDemo-iOS`](https://github.com/QazSmartVision-AI/PalmDemo-iOS) | iOS sample app (SwiftUI) |
+| [`PalmDemo-Flutter`](https://github.com/QazSmartVision-AI/PalmDemo-Flutter) | Flutter sample app (Dart) |
+| [`PalmDemo-React-Native`](https://github.com/QazSmartVision-AI/PalmDemo-React-Native) | React Native sample app (TypeScript) |
+| [`PalmDemo-Ionic-Cordova`](https://github.com/QazSmartVision-AI/PalmDemo-Ionic-Cordova) | Ionic and Cordova sample app (Angular and TypeScript) |
+| [`PalmDemo-MAUI`](https://github.com/QazSmartVision-AI/PalmDemo-MAUI) | .NET MAUI sample app (C#) |
 
 Each sample enrolls palms from the photo library or the live camera, identifies from a photo or the
 live camera, lists enrolled palms and includes a Quickstart screen.
