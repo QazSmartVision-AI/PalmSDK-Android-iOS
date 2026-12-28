@@ -64,7 +64,7 @@ above 0.71. Left and right hands are different palms.
 
 - Android Studio with JDK 17 and Android SDK 34
 - An Android 7.0 (API 24) or later device. The AAR includes `arm64-v8a`, `armeabi-v7a`, `x86` and
-  `x86_64` libraries. The x86 and x86_64 libraries have not been tested yet.
+  `x86_64` libraries.
 
 **iOS**
 
