@@ -168,3 +168,7 @@ The SDK includes ncnn (BSD-3-Clause); the iOS framework also includes OpenMP.
 ## Support
 
 Questions about the SDK, licenses or the samples: [info@qazsmartvision.com](mailto:info@qazsmartvision.com).
+
+## Related repositories
+
+- [Palm SDK for Windows and Linux](https://github.com/QazSmartVision-AI/PalmSDK-Windows-Linux): palm detection and 1:1 verification on a CPU or NVIDIA GPU.
